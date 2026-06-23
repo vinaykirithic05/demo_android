@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Vinay",
+    "department": "IT",
+    "attendance": 92
+  },
+  {
+    "id": 2,
+    "name": "Rahul",
+    "department": "CSE",
+    "attendance": 85
+  },
+  {
+    "id": 3,
+    "name": "Priya",
+    "department": "ECE",
+    "attendance": 96
+  },
+  {
+    "id": 4,
+    "name": "Arun",
+    "department": "MECH",
+    "attendance": 78
+  },
+  {
+    "id": 5,
+    "name": "Kaviya",
+    "department": "IT",
+    "attendance": 89
+  }
+]
